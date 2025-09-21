@@ -1,0 +1,11 @@
+name: Sample Github Actions Pipeline
+on: [push,fork]
+
+jobs:
+    run-shell-command:
+        runs-on: [ubuntu-latest]
+        name: Demo Job
+        steps:
+          - name: echo a string
+            run: echo "Hello DevSecOps Folks"
+            
